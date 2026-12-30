@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkumulator",
+  "version": "${version}",
+  "name": "Chunkumulator (UNOFFICIAL)",
+  "description": "Paces vanilla chunk batches by per-connection acknowledgement delay.",
+  "authors": [
+    "DuncanRuns"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/Chunkumulator-1.21.1-Fabric-Port",
+    "homepage": "https://github.com/DuncanRuns/Chunkumulator"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "mixins": [
+    "chunkumulator.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "1.21.1",
+    "fabricloader": ">=0.16.14",
+    "java": ">=21"
+  }
+}
